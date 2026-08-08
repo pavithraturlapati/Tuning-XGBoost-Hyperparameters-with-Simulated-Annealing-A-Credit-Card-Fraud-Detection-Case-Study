@@ -1,5 +1,4 @@
-# Tuning XGBoost Hyperparameters with Simulated Annealing
-### An Example in Credit Card Fraud Detection
+# Tuning XGBoost Hyperparameters with Simulated Annealing: A Credit Card Fraud Detection Case Study
 
 ## Overview
 
